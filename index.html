@@ -375,6 +375,19 @@
   .abwhy b{display:block;font-weight:800;font-size:1.02rem;line-height:1.55;color:var(--ink)}
   .abwhy p{margin:6px 0 0;font-size:.94rem;line-height:1.8;color:var(--ink-soft)}
 </style>
+  <style>
+    .lp-photo {
+      display: block;
+      width: min(calc(100% - 40px), 760px);
+      height: auto;
+      margin: clamp(24px, 4vw, 48px) auto 0;
+      border-radius: 14px;
+    }
+    .lp-photo--hero { width: min(calc(100% - 40px), 920px); }
+    @media (max-width: 600px) {
+      .lp-photo { width: calc(100% - 32px); border-radius: 10px; }
+    }
+  </style>
 </head>
 <body>
 <header class="nav">
@@ -456,6 +469,7 @@
         </p>
       </div>
     </div>
+    <img class="lp-photo lp-photo--hero" src="./lp-images/hero.webp" width="1440" height="960" alt="キャリアチェンジを目指してケース面接の練習をする様子" fetchpriority="high" decoding="async">
   </section>
 
   <!-- ============ MARKET ============ -->
@@ -527,6 +541,7 @@
         </div>
       </div>
     </div>
+    <img class="lp-photo" src="./lp-images/detail.webp" width="1200" height="800" alt="ホワイトボードで経営課題を整理するアナリスト" loading="lazy" decoding="async">
   </section>
 
   <!-- ============ INDUSTRY ============ -->
@@ -673,6 +688,7 @@
         <div class="ld rv"><span class="bar"></span><span class="yr">AFTER</span><h3>その先の選択肢<span>POST CONSULTING</span></h3><p>事業会社の経営企画・事業開発、スタートアップの幹部、独立。<b>コンサル経験は、その後の選択肢を広げる資格として機能します。</b></p></div>
       </div>
     </div>
+    <img class="lp-photo" src="./lp-images/context.webp" width="1200" height="800" alt="今後のキャリアを検討するコンサル志望者" loading="lazy" decoding="async">
   </section>
 
   <!-- ============ PROCESS ============ -->
