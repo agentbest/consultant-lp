@@ -126,6 +126,9 @@
   }
   .brand small{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.2em;color:var(--ink-faint);font-weight:600}
   .nav-links{display:flex;align-items:center;gap:26px}
+  /* 12/8 ヘッダーに「記事」を足した。項目を折り返さず、幅が足りない画面ではページ内リンク（#〜）を畳む */
+  .nav-links{gap:20px}.nav-links a{white-space:nowrap}
+  @media (max-width:1180px){.nav-links a[href^="#"]{display:none}}
   .nav-links a{font-size:.85rem;color:var(--ink-soft);font-weight:700;letter-spacing:.01em}
   .nav-links a:hover{color:var(--accent)}
   .nav-links a.btn-primary,.nav-links a.btn-primary:hover{color:#fff}
@@ -402,6 +405,7 @@
       <a href="#firms">ファームの種類</a>
       <a href="#reality">現実の話</a>
       <a href="#faq">よくある質問</a>
+      <a href="https://www.consultenshoku.com/career-media/">記事</a>
       <a href="/pickup/">おすすめ企業</a>
       <a href="https://calendly.com/r_matsuoka" target="_blank" rel="noopener" class="btn btn-primary">無料で面談予約</a>
     </nav>
